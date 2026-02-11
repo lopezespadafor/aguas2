@@ -1,0 +1,314 @@
+Nombre definitivo
+
+Aguatlas
+Tagline: Tu atlas práctico de ríos y embalses en España — datos claros, usos y avisos.
+
+Nota breve: hice una búsqueda preliminar y Aguatlas no aparece como portal nacional existente en los resultados principales; aun así, te recomiendo comprobar disponibilidad de dominio y marca antes de registrar (por ejemplo aguatlas.es o aguatlas.org).
+
+Idea central (1 frase)
+
+Aguatlas es una guía cartográfica pública que muestra, sin registros ni anuncios, el estado, usos y riesgos de ríos y embalses en España, y explica —en lenguaje claro— cuándo, dónde y cómo se puede usar (ocio, riego, presas, nivel de reserva) y qué ayudas o trámites existen.
+
+Filosofía / límites
+
+Qué es: herramienta de información pública, educativa y preventiva sobre recursos hídricos superficiales.
+
+Qué no es: no gestiona agua, no autoriza usos, no sustituye a organismos de cuenca ni sustituye asesoría técnica.
+
+Privacidad: sin registro, la interacción es local (cookies mínimas opcionales para preferencias de visualización).
+
+Estructura de la web (menú principal)
+
+Inicio
+
+¿Cómo funciona? (explicación breve + vídeo 1 min)
+
+Mapa interactivo — Ríos & Embalses (centro)
+
+Usos y permisos (ocio, riego, pesca, abastecimiento)
+
+Ayudas y subvenciones (por actividad / comunidad)
+
+Guías prácticas (seguridad, baño, pesca, gestión local)
+
+Fuentes y metodología (transparencia)
+
+Sobre Aguatlas / Contacto / Colabora
+
+Accesibilidad / Aviso legal
+
+Home — texto listo (para publicar tal cual)
+
+H1: Aguatlas — Tu atlas práctico de ríos y embalses en España
+Subheadline: Consulta con un vistazo niveles, riesgos, usos permitidos y ayudas oficiales por cuenca y embalse. Sin anuncios, sin registros.
+Intro (50–70 palabras):
+
+El agua en España cambia rápido: embalses suben o bajan, tramos de río se abren o se restringen, y las ayudas cambian por comunidad. Aguatlas combina datos oficiales y explicaciones sencillas para que puedas decidir (baño, pesca, riego, ocio) con seguridad y conocer qué recursos públicos existen en cada lugar.
+
+CTA principal: → Abrir mapa de ríos y embalses
+CTA secundaria: → Buscar ayudas por comunidad / actividad
+
+Dos grandes apartados (como pediste): INFORMACIÓN (texto) y MAPA (visual)
+
+Visualízalo exactamente dividido en pantalla: a la izquierda / primer bloque Información (guías, ayudas, permisos), a la derecha / segundo bloque Mapa interactivo (capas de ríos/embalses, filtros).
+
+APARTADO 1 — INFORMACIÓN CLARA (qué contiene y cómo funciona)
+Secciones internas
+
+Estado actual & guía rápida
+
+Explicación: qué mide un embalse (porcentaje de llenado), qué es el caudal en un río, por qué importa la tendencia (subida/bajada).
+
+Mensajes de seguridad: cuándo no bañarse, cuándo evitar navegar o pescar (restricciones temporales).
+
+Usos y permisos
+
+Explicación y enlaces sobre quién autoriza: Confederación Hidrográfica (cuencas fluviales), ayuntamientos para baños en playa fluvial, Consejerías autonómicas (pesca, navegación recreativa, riego).
+
+Mini-guías “¿Necesito permiso?” por uso: pesca recreativa, baño, embarcación sin motor, riego agrícola con bombeo, extracción excepcional.
+
+Ayudas y subvenciones
+
+Buscador muy simple (Comunidad → Municipio → Actividad: rehabilitación margen, control de plagas, modernización riego, seguridad de presas). Resultado: tarjeta con enlace oficial y resumen.
+
+Nota: enlazamos a convocatorias oficiales (Ministerio / comunidades / FEADER / fondos NextGeneration cuando proceda).
+
+Guías prácticas (textos listos, ver más abajo)
+
+Seguridad en embalses y zonas recreativas
+
+Cómo interpretar niveles del embalse
+
+Pesca: qué permisos y normas básicas
+
+Riego: qué comprobar antes de solicitar bombas o concesión de agua
+
+Alertas y avisos
+
+Enlace directo a avisos oficiales de crecidas, embalses con vertido, restricciones de uso por contaminación o sequía.
+
+APARTADO 2 — MAPA INTERACTIVO (tu núcleo visual)
+Propósito
+
+Mostrar contexto geográfico, estado operativo y usos permitidos para que ciudadanos, agricultores y recreacionistas tomen decisiones seguras y prácticas.
+
+Capas principales (activables)
+
+Embalses: nivel actual (%) y volumen (hm³) — con tendencia (sube/baja en 7/30 días) — (dato oficial MITECO / SAIH).
+
+Ríos: caudal estimado / nivel en estaciones — puntos SAIH / estaciones de aforo.
+
+Riesgo de crecida / alerta — capas con avisos (cuando activos).
+
+Calidad del agua (cuando disponible) — indicadores de contaminación o restricción de baño.
+
+Usos permitidos — símbolos para tramos aptos para baño, pesca, navegación, riego (con notas sobre permisos).
+
+Áreas protegidas / zonas sensibles — figuras protegidas (LIC, ZEPA) que afectan usos.
+
+Puntos de interés — accesos públicos, embarcaderos, playas fluviales, áreas de baño señalizadas, puntos de abastecimiento de agua.
+
+Subvenciones y proyectos activos — pins que enlazan a convocatorias en la zona.
+
+Mini-asistente “Mi río / mi embalse” (sin registro)
+
+Formulario rápido (2–3 preguntas):
+
+¿Qué buscas? (Baño, Pesca, Navegar, Riego, Información técnica)
+
+Localidad o nombre del río/embalse (autocompletar)
+
+¿Necesitas avisos históricos o solo estado actual?
+
+Respuesta: mapa centrado + 1 ficha resumen y botones: “Ayudas en esta cuenca” / “Avisos oficiales” / “Cómo interpretar este dato”.
+
+Ficha tipo — EMBALSE (lo que aparece al pinchar)
+
+Nombre: Embalse de X
+Cuenca: Cuenca Hidrográfica del X
+Nivel actual: 62% (12.345 hm³) — última actualización: 11/02/2026 .
+Tendencia: +3% (7 días)
+Capacidad total: 20.000 hm³
+Usos permitidos: Abastecimiento / Riego / Energía (según ficha)
+Restricciones actuales: Baño NO recomendado → aviso por bacterias (si aplica)
+Consejos prácticos: “Si tu intención es bañarte: busca playas fluviales señalizadas; evita orillas con corrientes.”
+Enlaces oficiales: Inventario de Presas y Embalses (MITECO), Boletín Hidrológico.
+
+Ficha tipo — TRAMO DE RÍO (lo que aparece al pinchar)
+
+Nombre del tramo: Río X — tramo Y (kilómetro A–B)
+Estación de control cercana: Estación Z (caudal: 12 m³/s; nivel: 1,2 m) — última actualización: fecha.
+Riesgo de crecida: Bajo / Medio / Alto (según modelo y avisos)
+Usos habituales: pesca recreativa (sujeto a permisos), navegación ligera, senderismo.
+Calidad: Buen / Regular / No apto (si hay datos de contaminación)
+Consejos: “No acampar en llanuras de inundación; consulta avisos si llueve intensamente.”
+
+Guías prácticas (textos listos — títulos + resumen; si quieres te las redacto completas)
+
+Cómo interpretar el nivel de un embalse — qué significa % vs hm³, por qué cambia rápido, qué implicaciones para riego y energía.
+
+Seguridad en playas fluviales y embalses — señales, corrientes peligrosas, zonas prohibidas.
+
+Pesca recreativa: permisos y buenas prácticas — licencias, vedas, zonas protegidas.
+
+Riego y cuotas: qué comprobar antes de pedir agua — concesiones, períodos, restricciones.
+
+Qué hacer ante un aviso de crecida — pasos rápidos para ciudadanos y propietarios ribereños.
+
+(Dime si quieres que te entregue 1 o varios textos completos ya redactados.)
+
+Buscador de ayudas / subvenciones (contenido conceptual)
+
+Interfaz simple (sin registro):
+
+Campos: Comunidad → Municipio → Tipo de actividad (mejora margen, modernización riego, seguridad de presas, restauración fluvial).
+
+Resultado: tarjeta por ayuda con resumen, quién la convoca, enlace oficial y documentos de interés.
+
+Nota: en muchos casos las ayudas llegan vía comunidades autónomas, fondos FEADER/UE o MITECO. Enlazamos siempre a convocatoria oficial.
+
+Fuentes y metodología (texto para la web — transparencia)
+
+Resumen corto: Aguatlas usa datos oficiales de los sistemas de información hidrológica del Ministerio y de las Confederaciones Hidrográficas (SAIH/visores), los boletines hidrológicos semanales y fuentes meteorológicas (AEMET) para las capas de caudal y embalses. Cuando usamos datos agregadores (por ejemplo embalses.net o visualizadores) lo indicamos. Los datos van siempre con su fecha de actualización.
+
+Enlaces clave (para tu página de Fuentes):
+
+Inventario de Presas y Embalses — MITECO.
+
+SAIH / Sistema Automático de Información Hidrológica (niveles y caudales).
+
+Boletín Hidrológico semanal (MITECO).
+
+AEMET — datos meteorológicos y balance hídrico.
+
+Agregadores útiles (para visualización pública): Embalses.net (usa fuentes oficiales).
+
+FAQ (lista lista para publicar)
+
+¿Aguatlas autoriza baños o riegos?
+No. Aguatlas informa. Las autorizaciones las concede la autoridad competente (Confederación Hidrográfica / comunidad / ayuntamiento).
+
+¿Los datos son oficiales?
+Sí: la mayoría provienen de MITECO, SAIH y AEMET; las fechas de última actualización aparecen en cada ficha.
+
+¿Por qué un embalse puede bajar mucho de nivel en pocos días?
+Por desembalses planificados, consumo (riego/abastecimiento), producción hidroeléctrica o falta de lluvia. Consulta la ficha y los avisos de la confederación.
+
+¿Puedo descargar los datos?
+Sí: ofrecemos enlaces a datasets públicos y un CSV resumen por cuenca (si la fuente lo permite).
+
+¿Cómo sé si puedo pescar o navegar?
+Mira la ficha del tramo; allí indicamos usos habituales y enlaces a normativa autonómica para licencias.
+
+¿Guardáis mi búsqueda o ubicación?
+No. Las preferencias de visualización pueden almacenarse en tu navegador si aceptas, pero no registramos usuarios.
+
+Microcopy listo (botones y mensajes)
+
+Botón mapa: “Abrir mapa — ver embalses y ríos”
+
+Tooltip embalse: “% = volumen embalsado respecto a la capacidad total; hm³ = hectómetro cúbico.”
+
+Mensaje de alerta: “Aviso: restricción activa en este tramo. Consulta el enlace oficial.”
+
+Mensaje vacío: “No hay datos disponibles para esta selección. Prueba ampliar la búsqueda.”
+
+Identidad visual (concepto)
+
+Logo: isotipo con gota/mapa + tipografía robusta.
+
+Paleta: Azul profundo #0C5DA5 (agua), verde oliva #2B8A4B (rios saludables), neutro #F6FAFF.
+
+Iconos: presa, caudal, aviso, baño, pesca, riego.
+
+Accesibilidad: contraste y lectura sencilla.
+
+Pitch corto (60s) — para Confederación / MITECO / Ayuntamiento
+
+Aguatlas ofrece a su cuenca un mapa público y didáctico del estado de ríos y embalses: niveles en tiempo (o última actualización), avisos, usos y ayudas. Es una herramienta de transparencia para ciudadanos, agricultores y técnicos: reduce consultas repetitivas y mejora la seguridad pública (baños, crecidas, riego). Ofrecemos integración de capas oficiales y un panel para la administración. ¿Les interesa una demo piloto para su cuenca?
+
+Hoja de ruta (piloto en 8 semanas — no técnica)
+
+Semana 1 — Preparación
+
+Elegir cuenca piloto (ej.: Tajo, Ebro, o cuenca media pequeña) y contacto con la Confederación Hidrográfica.
+
+Reunión para validar capas prioritarias y avisos.
+
+Semana 2–3 — Contenido
+
+Redacción de home, fichas tipo y 5 guías prácticas.
+
+Compilación de enlaces oficiales (MITECO, SAIH, AEMET).
+
+Semana 4–5 — Visualización
+
+Definir diseño del mapa y botones de capas, preparar mockups (contenido y microcopy ya listo).
+
+Semana 6 — Prueba ciudadana
+
+Test con 10 usuarios: agricultores, bañistas, técnicos locales. Recoger feedback.
+
+Semana 7 — Piloto público
+
+Lanzamiento en la cuenca piloto + nota de prensa + taller informativo.
+
+Semana 8 — Iteración
+
+Ajustes por feedback; preparar paquete de oferta para otras confederaciones/ayuntamientos.
+
+KPIs (medición de impacto)
+
+Consultas de fichas de embalse/río por mes.
+
+Búsquedas de ayudas por cuenca.
+
+Nº de notificaciones de aviso consultadas.
+
+Solicitudes de integración / colaboración por parte de administraciones.
+
+Reducción de consultas repetidas a confederaciones (si la confederación lo registra).
+
+Riesgos y mitigaciones
+
+Dato desactualizado: siempre mostrar fecha y enlace a la fuente.
+
+Interpretaciones erróneas (p. ej. baño seguro): incorporar avisos muy claros y “si duda, consulta al organismo local”.
+
+Responsabilidad legal: cláusula de exención; aclarar que la web informa, no autoriza.
+
+Dependencia de APIs oficiales: ofrecer cache con fecha y notificar fallos en la capa.
+
+Comunicación y difusión
+
+Nota de prensa en lanzamiento local + taller con asociaciones agrarias y clubes de pesca.
+
+Post educativo: “Cómo leer un embalse en 60 segundos” (vídeo corto).
+
+Colaboración con centros escolares para educación hídrica.
+
+Fuentes oficiales clave (para citar en la web)
+
+Inventario de Presas y Embalses — Ministerio para la Transición Ecológica (MITECO).
+
+Sistema Automático de Información Hidrológica (SAIH) — información en tiempo real sobre caudales y niveles.
+
+Boletín Hidrológico semanal (MITECO) — series históricas y datos agregados por embalse.
+
+AEMET — OpenData (balance hídrico, precipitaciones) — para tendencias meteorológicas que afectan ríos.
+
+Agregadores y visualizadores (ej.: Embalses.net) — útiles para presentación pública, siempre enlazando fuentes oficiales.
+
+Entregables que te dejo ya (listos para copiar)
+
+Nombre + tagline + justificación.
+
+Menú y estructura.
+
+Home (texto y CTAs).
+
+Fichas tipo (embalse / tramo de río).
+
+Guías prácticas listadas (puedo redactarlas completas si quieres).
+
+FAQ, microcopy, pitch y hoja de ruta.

@@ -1,0 +1,146 @@
+Mejora de beta — prioridad: añadir y actualizar embalses (península + islas) y robustecer datos (hm³, % llenado, historial)
+
+Mensaje principal (para enviar al equipo de desarrollo / datos — versión larga)
+
+Hola equipo,
+
+Ya tenemos una beta funcional y quiero centrar el trabajo en mejorar y ampliar los datos —no en rehacer la aplicación desde cero. La prioridad ahora es incorporar más embalses y puntos de control de ríos (península, Illes Balears, Canarias, Ceuta y Melilla), garantizar que cada ficha muestre hectómetros cúbicos y % de llenado con fecha/hora, y mantener la información siempre lo más actualizada posible.
+
+A continuación detallo exactamente qué espero, por qué, y cómo quiero que lo abordemos sin grandes rediseños:
+
+1) Objetivo inmediato (resumido)
+
+Aumentar cobertura: todos los embalses detectables en España en la base de datos del producto beta (incluyendo pequeños embalses y presas insulares).
+
+Mejorar la ficha por embalse: que muestre capacidad (hm³), volumen actual (hm³), % de llenado, fecha/hora de la medida, tendencia y enlace a la fuente.
+
+Automatizar actualización y trazabilidad de la procedencia (embalses.net y/o fuentes oficiales), con aviso visible cuando la información no esté verificada oficialmente.
+
+2) Prioridades funcionales (ordenadas — trabajar sobre la beta existente)
+
+Catalogación de embalses faltantes: generar lista de embalses que aún no están en la beta (incluidas islas).
+
+Normalizar campos clave en cada ficha: nombre oficial, lat/lon, comunidad autónoma, cuenca, capacidad (hm³), volumen actual (hm³), % llenado, timestamp, fuente.
+
+Actualizar frecuencia y origen: integrar embalses.net como fuente y, cuando posible, contrastar con MITECO/SAIH o Confederaciones. Mostrar claramente “fuente” y “última actualización”.
+
+Interfaz mínima para usuario: tooltip + popup con los datos arriba y botón para ver historial/descargar CSV.
+
+Panel de control interno: ver qué embalses no tienen datos recientes o requieren verificación manual.
+
+Agrupación por comunidad autónoma: sumar capacidad/volumen y mostrar % medio por CA en panel resumen.
+
+3) Checklist operativo (entregables concretos)
+
+ Listado maestro de embalses detectados en embalses.net que todavía no están en la beta (CSV con nombre, coord, enlace fuente).
+
+ Script de importación incremental para añadir nuevos embalses a la BD (sin borrar datos actuales) — preferible usar ETL que inserte y marque origen.
+
+ Normalización de nombres y deduplicación (reglas simples: comparar coordenadas + nombre).
+
+ Ficha ampliada en frontend con hm³ y % por defecto, timestamp visible y enlace “Fuente / Ver en embalses.net” y “Fuente oficial (si existe)”.
+
+ Historial descargable (CSV) de las series recogidas por embalse.
+
+ Indicador de fiabilidad en la ficha: “Fuente oficial / Agregado (embalses.net) / No verificado”.
+
+ Panel interno con embalses pendientes de verificación y errores de ingestión.
+
+ Log de cambios por embalse (quién/qué/fecha).
+
+ Aviso legal breve en cada ficha: “Datos informativos — consulte la Confederación Hidrográfica para trámites oficiales”.
+
+4) Reglas de actualización y prioridad de fuentes
+
+Preferir fuentes oficiales (MITECO, SAIH, Confederaciones) cuando existan.
+
+Usar embalses.net como agregador secundario/rápido si no hay API oficial o para completar cobertura —pero contactar y acordar permiso (ver mensaje listo para embalses.net más abajo).
+
+Mostrar siempre la fecha/hora de la última lectura; si la fuente no actualiza con la frecuencia necesaria, indicar claramente “última medida” y usar la última disponible como fallback.
+
+Implementar un mecanismo de aviso si la diferencia entre embalses.net y fuente oficial excede un umbral (ej. ±10%) para revisión manual.
+
+5) Inclusión de islas y archipiélagos
+
+No dejar fuera Canarias, Baleares, Ceuta y Melilla: el inventario debe incluir presas y embalses insulares.
+
+Si embalses.net u otra fuente no cubre alguno, priorizar contacto con la Confederación Hidrográfica o la administración autonómica correspondiente para completar datos.
+
+6) Criterios de aceptación (QA)
+
+Cada embalse nuevo añadido muestra: nombre, coordenadas, capacidad (hm³), volumen actual (hm³), % llenado, fecha/hora, fuente.
+
+No deben existir duplicados geoespaciales (mismo punto con variantes de nombre).
+
+Las fichas deben cargar y mostrar datos sin errores en la beta (popup y CSV descargable).
+
+El panel interno debe listar todos los embalses con “última actualización” y permitir filtrar por antigüedad (> X días).
+
+El botón de “Fuente” abre la URL correcta en embalses.net o fuente oficial.
+
+7) Riesgos concretos y cómo mitigarlos (muy enfocado en la beta)
+
+Scraping sin permiso: antes de automatizar extracción masiva desde embalses.net, pedir permiso por escrito. Mitigación: usar embalses.net solo como fuente temporal hasta asegurar acceso a APIs oficiales o convenio.
+
+Inconsistencias entre fuentes: mostrar ambas fuentes y prioritizar la oficial; marcar la discrepancia y crear un ticket de verificación.
+
+Datos faltantes en archipiélagos: priorizar contacto con administraciones locales; añadir un proceso manual corto para completar fichas críticas.
+
+Mensaje listo para embalses.net (email / contacto formal)
+
+Asunto: Solicitud de colaboración / permiso de uso de datos — [Nombre del proyecto — Beta]
+
+Hola,
+
+Soy [tu nombre] del proyecto Aguatlas (beta en producción). Estamos ampliando la cobertura de embalses y ríos en nuestra aplicación para ofrecer fichas completas (capacidad en hm³, volumen actual, % llenado y series históricas) para todo el territorio español, incluidas las islas.
+
+Hemos detectado que embalses.net dispone de una recopilación muy completa y nos gustaría solicitar permiso para leer/usar los datos (con la atribución correspondiente) o discutir alternativas (acceso a datos, API, convenio). No pretendemos reproducir la web, solo utilizar los datos públicamente disponibles para mejorar la información ciudadana y enlazar a la fuente original.
+
+¿Podemos hablar o recibir información sobre condiciones de uso, límites de petición y atribución requerida? Si lo prefieren, detallamos el uso previsto y las medidas de atribución en un breve plan.
+
+Muchas gracias y un saludo,
+[Tu nombre] — [Contacto] — [Enlace a la beta]
+
+Mensaje listo para el equipo (versión corta, para gestor de tareas / Trello)
+
+Tarea: Ampliar la cobertura de embalses
+
+Añadir todos los embalses detectables (península + islas).
+
+Priorizar campos: capacidad (hm³), volumen actual (hm³), % llenado, timestamp, fuente.
+
+Usar embalses.net como fuente de cobertura pero confirmar permiso; contrastar con MITECO/SAIH cuando sea posible.
+
+Entrega esperada: lista CSV de embalses faltantes + scripts ETL para import incremental + fichas en frontend con hm³ y descarga CSV.
+
+QA: no duplicados, timestamp visible, enlace a fuente.
+
+Métricas de éxito (cómo sabremos que la mejora funcionó)
+
+% de embalses existentes en la beta que pasan a estar completados con hm³ y timestamp.
+
+Cobertura geográfica (península + % de islas cubiertas).
+
+Tiempo medio hasta que un embalse nuevo detectado aparece en la beta (si lo automatizamos).
+
+Número de discrepancias detectadas entre embalses.net y fuentes oficiales (y tasa de resolución).
+
+Notas legales y de atribución (imprescindible)
+
+No automatizar scraping masivo sin permiso de embalses.net. Pedir autorización y acordar límites.
+
+Siempre mostrar atribución clara: “Datos: embalses.net / MITECO / Confederación X — última actualización: dd/mm/yyyy hh:mm”.
+
+Añadir clausula en la ficha: “Datos informativos; no sustituyen la consulta oficial para trámites”.
+
+Acciones concretas que quiero que hagáis ahora (prioridad)
+
+Generar CSV listado maestro de embalses que faltan en la beta (incluidas islas) — entrega inmediata.
+
+Implementar import incremental para añadir esos embalses y normalizar campos (hm³, %).
+
+Habilitar la visualización del hm³ y % en las fichas existentes y nuevas.
+
+Preparar email a embalses.net solicitando permiso (texto adjunto arriba).
+
+Activar panel interno de verificación con filtros por “última actualización”.
